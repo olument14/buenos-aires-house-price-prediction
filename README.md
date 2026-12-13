@@ -66,8 +66,8 @@ Place the five CSV files in the project root (next to the notebook) before runni
 ## How to run
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-cd YOUR-REPO-NAME
+git clone https://github.com/olument14/buenos-aires-house-price-prediction.git
+cd buenos-aires-house-price-prediction
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
