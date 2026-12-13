@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.7
+seaborn>=0.12
+missingno>=0.5
+scikit-learn>=1.4        # root_mean_squared_error was added in 1.4
+category_encoders>=2.6
+jupyter>=1.0
